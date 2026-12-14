@@ -1,0 +1,8 @@
+# QDL Physics Institute
+# https://qdlphysics.org/
+# Public scientific research and educational resources
+
+User-agent: *
+Allow: /
+
+Sitemap: https://qdlphysics.org/sitemap.xml
